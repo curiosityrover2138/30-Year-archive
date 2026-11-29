@@ -1,6 +1,166 @@
 Put all past weekly tracking here to find trends
 
 
+23-29
+
+
+THEME: Perfect monk mode. No distractions. Do USACO, Guitar and Work perfectly. 
+Train your mind to combat tsunamis. Be satisfied and focus on effort. Results will follow.
+
+VERDICT:Around 80% now. Decent but can improve overall. Need to keep working on perfecting USACO flow so I can find ways even when I am stuck, and keep thinking instead of staring at the ceiling. 
+For guitar I need to keep pushing. For work I need to work even when there is no urgency.
+For gym always do cardio 15 mins in the end. And adhere to routine. as of now intensity is there but muscle groups is all over the place, hence making any consistent load impossible to track. Also always take water
+as there is no reliable water there.
+
+
+
+1. USACO 15+ hrs per week. Perfect focus. No distractions during USACO time. 2-3 hours a day DONE. Good but still getting stuck, need to practice how to consistently break such blocks
+2. Guitar 10+ hrs. Need to ramp up to prevent injuries. Have theory/practice split 50-50. GOOD. Need to do more and do consistent 2-3 hrs including theory everyday.
+3. Perfect work. 40+ hrs a week . Do all company work and be very productive. Document as well and teach Tirath. DECENT. ehh. didn't work because nothing was urgent. From next week will work even when not urgent. Need
+to manufacture urgency so that i dont fall behind. GOOD. Did but nothing urgent so slacked. Need to do 40+ hrs a week even when not urgent.
+4. Do some physics and mathematics sums in free time. Learn from Sears and Zemansky and do problem sums NOT DONE. EHH, fine not  a priority but try
+5. Exercise gym 4 days a week. Walk 2 days. Intense gym sessions to blow steam. GOOD.
+6. Quiet your mind. Pure focus. Pure execution. Be curious. VERY GOOD. Satisfied with how I behaved this week.
+7. Relax with Books, sleep. Watch 1 movie/opera at the end of the week. GOOD
+8. Get total to 60+ hrs a week no matter what. DONE
+9. Perfect routine. Good diet and sleep. Good book reading. But not too much (<=10 hrs per week) GOOD
+10. For the love of god no social media, linkedin and no bs talking to clankers. Don't overwork your muscles both at gym and guitar. Never let anything cause injuries. GOOD
+
+WEIGHT: 51. Panic as decided. Need to lose 1 kg in 2 weeks. By 30th  need to decrease it to <50 always. Its getting too much. I am also ending up eating unhealthy.
+Got it down to 50.3. Will need to keep losing so that its around 49 always.
+
+
+
+
+
+
+
+
+23
+
+Approx calories - Protein- Rating: (Heavy, Medium or Light) (tracking optional)
+
+CP/Math/Physics: Sessions->1 Progress ->trying but stuck. lock in.
+Book: Sessions-> Progress -> (tracking optional)
+Guitar: Sessions->10 mins Progress -> very bad. no excuses from tomorrow/
+Exercise: Sessions->0 Progress -> Gym:
+Work: Sessions-> 4 Progress ->a bit on edge due to what glen will say. but will see. hopefully things should be fine.
+update. it was fine. Just need to test everything thoroughly in dev. checked with glen and apparently i can as long as
+i know how to reverse any change and know the admin table updates
+Sleep:decent (Good/Decent/Bad) (tracking optional)
+
+a bit out of sync from the last 1 month but I need to be very very mature and work 70+ hour flow weeks. My job is to be great no matter what the situation. Not to always show outstanding results.
+My goal is total flow. Not results. Decouple yourself from results.
+
+Even at work, always be transparent, always have hallmark behavior of a great great colleague and a very intelligent helpful individual. THATs your job. Not to always get great results. Thats impossible.
+Focus on the perfect flow and effort and results will follow.
+
+This was like most days. which is bad. But I am doing something very hard. So its expected. I CAN DO THIS. ONLY focus on 3 main things. USACO, Work and Guitar. See exercise/gym as the break and other things as the major
+tasks of the week. Need to get consistent 50-60 hrs per week in these 3 things, and I will be golden. FOCUS ON DEEP TRUE MONK MODE. Deep focus= deep results.
+
+
+
+
+24
+
+Approx calories - Protein- Rating: (Heavy, Medium or Light) (tracking optional)
+
+CP/Math/Physics: Sessions->1.5 Progress ->1 done UT
+Book: Sessions->0 Progress -> (tracking optional)
+Guitar: Sessions-> 52 mins Progress ->do more from tomorrow. can do 2-3 hrs in 2-3 sessions
+Exercise: Sessions->0 Progress ->0 Gym: Will go tomorrow
+Work: Sessions-> 4 Progress ->code changes
+Sleep: good (Good/Decent/Bad) (tracking optional)
+
+Getting 70-80% now. Still ending up wasting some time with clanker or just in my mind. Need to focus 100% 
+
+
+
+25
+
+Approx calories - Protein- Rating: (Heavy, Medium or Light) (tracking optional)
+
+CP/Math/Physics: Sessions->1 Progress ->stuck but feeling close.
+Book: Sessions-> Progress -> (tracking optional)
+Guitar: Sessions->1/2 session Progress ->decent. much better than before
+Exercise: Sessions->decent session Progress -> Gym:Y
+Work: Sessions-> 2 Progress ->going through things and understanding. From tomorrow will very positively start understanding all steps in new brand build.
+Sleep: bad, stressful due to attack (Good/Decent/Bad) (tracking optional)
+
+
+
+
+
+26
+
+Approx calories - Protein- Rating: (Heavy, Medium or Light) (tracking optional)
+
+CP/Math/Physics: Sessions->2 Progress ->stuck still.
+Book: Sessions-> Progress -> (tracking optional)
+Guitar: Sessions-> 1 Progress ->decent. will do better
+Exercise: Sessions->1/2 Progress ->decent. Gym:Y
+Work: Sessions->0 Progress ->ehh. can start from tomorrow. nothing urgent.
+Sleep:good (Good/Decent/Bad) (tracking optional)
+relaxed(after 10 days, fine)
+
+
+27
+
+Approx calories - Protein- Rating: (Heavy, Medium or Light) (tracking optional)
+
+CP/Math/Physics: Sessions->1 Progress ->still stuck. dont know how to progress. its similar idea as lca which I also wasnt able to do. Need to study and see whats missing by thinking outside the box.
+Book: Sessions-> Progress -> (tracking optional)
+Guitar: Sessions-> 1/2 Progress ->romanza done.
+Exercise: Sessions->0 Progress -> Gym:nah
+Work: Sessions->0 Progress ->not much work. just meetings.
+Sleep: good (Good/Decent/Bad) (tracking optional)
+
+
+
+28
+
+Approx calories - Protein- Rating: (Heavy, Medium or Light) (tracking optional)
+
+CP/Math/Physics: Sessions->2 Progress ->still stuck. I hav eto read some things mentioned in the pdf. some mix of dp and max-length idea.
+Book: Sessions-> Progress -> (tracking optional)
+Guitar: Sessions->30 mins Progress ->should have done more. but got late for no reason. need to sit atleast once before 5
+Exercise: Sessions->1 Progress -> done cardio as well decent. Gym:Y do cardio as well
+Work: Sessions->0 Progress ->0
+Sleep:good (Good/Decent/Bad) (tracking optional)
+
+
+
+29
+
+Approx calories - Protein- Rating: (Heavy, Medium or Light) (tracking optional)
+
+CP/Math/Physics: Sessions-> Progress ->
+Book: Sessions-> Progress -> (tracking optional)
+Guitar: Sessions->1 Progress ->did around 10 hrs weekly. good.
+Exercise: Sessions->1/2 Progress -> decent. Gym:Y do intense cardio 
+Work: Sessions->0 Progress ->0
+Sleep: (Good/Decent/Bad) (tracking optional)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 OFF DAYS, BAD. DEPRESSED SHIT. Need to fix from 19-30
 
