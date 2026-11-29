@@ -134,7 +134,7 @@ Sleep:good (Good/Decent/Bad) (tracking optional)
 
 Approx calories - Protein- Rating: (Heavy, Medium or Light) (tracking optional)
 
-CP/Math/Physics: Sessions-> Progress ->
+CP/Math/Physics: Sessions-> 2 Progress ->still stucks. sucks. need to fix it but dont know how. need to just keep trying probably.
 Book: Sessions-> Progress -> (tracking optional)
 Guitar: Sessions->1 Progress ->did around 10 hrs weekly. good.
 Exercise: Sessions->1/2 Progress -> decent. Gym:Y do intense cardio 
