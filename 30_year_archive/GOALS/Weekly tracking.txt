@@ -19,27 +19,78 @@ THEME: Keep perfecting monk mode. Do great work, USACO and guitar. No distractio
 Weight: 50.3
 
 30
+Approx calories - Protein- Rating: (Heavy, Medium or Light) (tracking optional)
 
+CP/Math/Physics: Sessions-> Progress ->
+Book: Sessions-> Progress -> (tracking optional)
+Guitar: Sessions-> Progress ->
+Exercise: Sessions-> Progress -> Gym:
+Work: Sessions-> Progress ->
+Sleep: (Good/Decent/Bad) (tracking optional)
 
 
 
 1
+Approx calories - Protein- Rating: (Heavy, Medium or Light) (tracking optional)
 
+CP/Math/Physics: Sessions-> Progress ->
+Book: Sessions-> Progress -> (tracking optional)
+Guitar: Sessions-> Progress ->
+Exercise: Sessions-> Progress -> Gym:
+Work: Sessions-> Progress ->
+Sleep: (Good/Decent/Bad) (tracking optional)
 
 
 2
+Approx calories - Protein- Rating: (Heavy, Medium or Light) (tracking optional)
 
+CP/Math/Physics: Sessions-> Progress ->
+Book: Sessions-> Progress -> (tracking optional)
+Guitar: Sessions-> Progress ->
+Exercise: Sessions-> Progress -> Gym:
+Work: Sessions-> Progress ->
+Sleep: (Good/Decent/Bad) (tracking optional)
 
 
 3
+Approx calories - Protein- Rating: (Heavy, Medium or Light) (tracking optional)
 
+CP/Math/Physics: Sessions-> Progress ->
+Book: Sessions-> Progress -> (tracking optional)
+Guitar: Sessions-> Progress ->
+Exercise: Sessions-> Progress -> Gym:
+Work: Sessions-> Progress ->
+Sleep: (Good/Decent/Bad) (tracking optional)
 
 
 4
+Approx calories - Protein- Rating: (Heavy, Medium or Light) (tracking optional)
 
+CP/Math/Physics: Sessions-> Progress ->
+Book: Sessions-> Progress -> (tracking optional)
+Guitar: Sessions-> Progress ->
+Exercise: Sessions-> Progress -> Gym:
+Work: Sessions-> Progress ->
+Sleep: (Good/Decent/Bad) (tracking optional)
 
 
 5
+Approx calories - Protein- Rating: (Heavy, Medium or Light) (tracking optional)
 
+CP/Math/Physics: Sessions-> Progress ->
+Book: Sessions-> Progress -> (tracking optional)
+Guitar: Sessions-> Progress ->
+Exercise: Sessions-> Progress -> Gym:
+Work: Sessions-> Progress ->
+Sleep: (Good/Decent/Bad) (tracking optional)
 
 6
+Approx calories - Protein- Rating: (Heavy, Medium or Light) (tracking optional)
+
+CP/Math/Physics: Sessions-> Progress ->
+Book: Sessions-> Progress -> (tracking optional)
+Guitar: Sessions-> Progress ->
+Exercise: Sessions-> Progress -> Gym:
+Work: Sessions-> Progress ->
+Sleep: (Good/Decent/Bad) (tracking optional)
+
