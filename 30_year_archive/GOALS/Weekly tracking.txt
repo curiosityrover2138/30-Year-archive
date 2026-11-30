@@ -21,10 +21,10 @@ Weight: 50.3
 30
 Approx calories - Protein- Rating: (Heavy, Medium or Light) (tracking optional)
 
-CP/Math/Physics: Sessions-> Progress ->
+CP/Math/Physics: Sessions->3 Progress ->idek how to proceed. stuck bad in this one.
 Book: Sessions-> Progress -> (tracking optional)
 Guitar: Sessions-> Progress ->
-Exercise: Sessions-> Progress -> Gym:
+Exercise: Sessions->0 Progress ->0 Gym:
 Work: Sessions->1/2 Progress ->just trainings completed.
 Sleep:good (Good/Decent/Bad) (tracking optional)
 
