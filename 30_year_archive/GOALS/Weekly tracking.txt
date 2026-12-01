@@ -35,7 +35,7 @@ Approx calories - Protein- Rating: (Heavy, Medium or Light) (tracking optional)
 
 CP/Math/Physics: Sessions-> 1 Progress ->i think i understand now.just need to implement the lca idea properly. still stuck since its so hard to implement with many cases. sketch the possibilities.
 Book: Sessions-> Progress -> (tracking optional)
-Guitar: Sessions->1/2 Progress ->can do better.
+Guitar: Sessions->1/2 Progress ->can do better. need 2 sessions
 Exercise: Sessions->1/2 Progress ->good. did cardio as well 15 mins Gym:Y 
 Work: Sessions->3 Progress ->
 Sleep:decent (Good/Decent/Bad) (tracking optional)
