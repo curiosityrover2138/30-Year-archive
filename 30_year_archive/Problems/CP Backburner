@@ -9,6 +9,8 @@ no matter if they are in same or different path. Keep trying.
 I have a feeling all these roadblocks are due to DP concept after 1600 cf elo. Expected, but will get cleared once I get to around 50% gold. Will keep trying as much as possible. Also need to implement theory as
 given in pdf usnig code and turn pseudocode into code first before attempting these problems.
 
+Found it. The missing theory was backtracking. I didn't know I could backtrack instead of getting MLE. 
+
 https://usaco.org/index.php?page=viewproblem2&cpid=968
 
 I think its similar to the floodfill issue I was facing. Something I can precompute. Its giving TLE if I do O(NxM) and giving MLE if I precompute everything in a matrix O(N^2). None are working.
