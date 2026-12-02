@@ -44,7 +44,7 @@ Sleep:decent (Good/Decent/Bad) (tracking optional)
 2
 Approx calories - Protein- Rating: (Heavy, Medium or Light) (tracking optional)
 
-CP/Math/Physics: Sessions-> Progress ->
+CP/Math/Physics: Sessions->1 Progress ->stuck. expected roadblock, most probably due to dp concepts.
 Book: Sessions-> Progress -> (tracking optional)
 Guitar: Sessions-> Progress ->
 Exercise: Sessions-> Progress -> Gym:N WALK
