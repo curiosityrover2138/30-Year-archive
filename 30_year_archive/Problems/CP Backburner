@@ -2,6 +2,10 @@ Think about these problems until you can solve them yourself. Study concepts, no
 periodically
 
 
+https://atcoder.jp/contests/abc267/tasks/abc267_f
+
+Same issue as Milk Visits. TLE if I do any sort of traversal within the query. MLE if I store too much info. Not able to compute the distance just from the depth because of multiple nodes having same values 
+no matter if they are in same or different path. Keep trying.
 
 https://usaco.org/index.php?page=viewproblem2&cpid=968
 
