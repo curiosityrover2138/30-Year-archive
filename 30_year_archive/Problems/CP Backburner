@@ -6,6 +6,8 @@ https://atcoder.jp/contests/abc267/tasks/abc267_f
 
 Same issue as Milk Visits. TLE if I do any sort of traversal within the query. MLE if I store too much info. Not able to compute the distance just from the depth because of multiple nodes having same values 
 no matter if they are in same or different path. Keep trying.
+I have a feeling all these roadblocks are due to DP concept after 1600 cf elo. Expected, but will get cleared once I get to around 50% gold. Will keep trying as much as possible. Also need to implement theory as
+given in pdf usnig code and turn pseudocode into code first before attempting these problems.
 
 https://usaco.org/index.php?page=viewproblem2&cpid=968
 
