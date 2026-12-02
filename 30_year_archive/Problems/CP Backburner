@@ -18,7 +18,7 @@ https://usaco.org/index.php?page=viewproblem2&cpid=1110
 Just tired of flood fills. This wont be done before a week so letting go for now. Later once I shuffle some more topics will come again. Very last problem so not bad.
 
 
-Notes I wrote. Try brute force first and then see. 
+ Try brute force first and then see. 
 // Maybe points that have 3 cows beside them are the interesting ones. If it has cows, I start with there, if it doesnt' have , and it becomes part of visited, then thats also possible
 // Something like this.
 // Since N=1e5. There has to be soemthing I need to precompute. I cannot do it using flood fill naively
