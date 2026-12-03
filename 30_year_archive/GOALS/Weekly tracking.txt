@@ -12,7 +12,7 @@ THEME: Keep perfecting monk mode. Do great work, USACO and guitar. No distractio
 4. Do some sums from Sears & Zemansky physics.
 5. Read book. Relax with Opera.
 6. Gym 4 days a week. Do cardio everyday. Adhere to gym routine for the day.
-7. Perfect routine. Relax on sunday. Total 65 hrs a week.
+7. Perfect routine. Relax on sunday(no need due to nightfall). Total 65 hrs a week.
 8. Get weight <50
 
 
@@ -60,7 +60,7 @@ Book: Sessions-> Progress -> (tracking optional)
 Guitar: Sessions-> Progress ->
 Exercise: Sessions-> Progress -> Gym:Y
 Work: Sessions-> Progress ->
-Sleep: (Good/Decent/Bad) (tracking optional)
+Sleep:decent (Good/Decent/Bad) (tracking optional)
 
 
 4
