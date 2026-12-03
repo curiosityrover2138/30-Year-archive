@@ -48,7 +48,7 @@ CP/Math/Physics: Sessions->1 Progress ->stuck. expected roadblock, most probably
 Book: Sessions-> Progress -> (tracking optional)
 Guitar: Sessions->1/2 Progress ->decent. did 2 sessions but shallow. will do more.
 Exercise: Sessions-> Progress -> Gym:N WALK
-Work: Sessions-> Progress ->
+Work: Sessions-> 3 Progress ->lots of work.
 Sleep: good (Good/Decent/Bad) (tracking optional)
 
 
