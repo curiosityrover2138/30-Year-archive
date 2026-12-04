@@ -9,7 +9,7 @@ no matter if they are in same or different path. Keep trying.
 I have a feeling all these roadblocks are due to DP concept after 1600 cf elo. Expected, but will get cleared once I get to around 50% gold. Will keep trying as much as possible. Also need to implement theory as
 given in pdf usnig code and turn pseudocode into code first before attempting these problems.
 
-Found it. The missing theory was backtracking. I didn't know I could backtrack instead of getting MLE. 
+The missing theory was backtracking. I didn't know I could backtrack instead of getting MLE. But still unable to solve it after this. Same issue due to multiple nodes having same distance but different from the "a" node
 
 https://usaco.org/index.php?page=viewproblem2&cpid=968
 
