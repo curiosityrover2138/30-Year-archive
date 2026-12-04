@@ -70,7 +70,7 @@ CP/Math/Physics: Sessions->3 Progress ->always feeling close so keep getting stu
 to do both of them later anyways. Not an issue.
 Book: Sessions-> Progress -> (tracking optional)
 Guitar: Sessions-> Progress ->
-Exercise: Sessions-> Progress -> Gym: N WALK
+Exercise: Sessions->0 Progress -> Gym: N WALK
 Work: Sessions->0 Progress ->0
 Sleep:good (Good/Decent/Bad) (tracking optional)
 
