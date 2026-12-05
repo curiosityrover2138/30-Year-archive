@@ -88,7 +88,7 @@ CP/Math/Physics: Sessions->1 Progress ->meh. tried but failing. will give contes
 I dont intend to upsolve the contest problems as usaco.guide and trianing are the main targets.
 Book: Sessions-> Progress -> (tracking optional)
 Guitar: Sessions-> Progress ->
-Exercise: Sessions-> Progress -> Gym:Y
+Exercise: Sessions-> Progress -> Gym: VERY tired today. Didn't get to sleep in afternoon. Need to ensure sleep is great in gym days. Will just do some exercise and have intense session tomorrow to compensate.
 Work: Sessions-> Progress ->
 Sleep:decent (Good/Decent/Bad) (tracking optional)
 
