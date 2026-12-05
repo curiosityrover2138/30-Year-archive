@@ -102,7 +102,9 @@ Approx calories - Protein- Rating: (Heavy, Medium or Light) (tracking optional)
 CP/Math/Physics: Sessions->1 Progress ->meh. tried but failing. will give contest 1 a week to get SOME wins and break tunnel vision. Also decided to go through editorials for problems in CF contests since
 I dont intend to upsolve the contest problems as usaco.guide and trianing are the main targets.
 Book: Sessions-> Progress -> (tracking optional)
-Guitar: Sessions-> Progress ->
+Guitar: Sessions->0 Progress ->messed up. got too delayed and now its 9:35 so will let go and do tomorrow. Just need to focus and do atleast SOME before 5.
+
+
 Exercise: Sessions-> Progress -> Gym: VERY tired today. Didn't get to sleep in afternoon. Need to ensure sleep is great in gym days. Will just do some exercise and have intense session tomorrow to compensate.
 Work: Sessions->1 Progress ->solved stress partly. need to do more to get good at it. Need to definitely work 40+ hrs from tomorrow and with full focus.
 Sleep:decent (Good/Decent/Bad) (tracking optional)
@@ -112,7 +114,7 @@ Approx calories - Protein- Rating: (Heavy, Medium or Light) (tracking optional)
 
 CP/Math/Physics: Sessions-> Progress ->
 Book: Sessions-> Progress -> (tracking optional)
-Guitar: Sessions->0 Progress ->messed up. got too delayed and now its 9:35 so will let go and do tomorrow. Just need to focus and do atleast SOME before 5
+Guitar: Sessions-> Progress ->
 Exercise: Sessions-> Progress -> Gym:Y
 Work: Sessions-> Progress ->
 Sleep: (Good/Decent/Bad) (tracking optional)
