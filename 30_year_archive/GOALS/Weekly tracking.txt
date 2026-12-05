@@ -104,7 +104,7 @@ I dont intend to upsolve the contest problems as usaco.guide and trianing are th
 Book: Sessions-> Progress -> (tracking optional)
 Guitar: Sessions-> Progress ->
 Exercise: Sessions-> Progress -> Gym: VERY tired today. Didn't get to sleep in afternoon. Need to ensure sleep is great in gym days. Will just do some exercise and have intense session tomorrow to compensate.
-Work: Sessions-> Progress ->
+Work: Sessions->1 Progress ->solved stress partly. need to do more to get good at it. Need to definitely work 40+ hrs from tomorrow and with full focus.
 Sleep:decent (Good/Decent/Bad) (tracking optional)
 
 6
