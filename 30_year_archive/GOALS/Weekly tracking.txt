@@ -21,7 +21,8 @@ from next week.
 
 
 
-Weight: 50.3
+Weight: 50.3 
+WEIGHT NOW: 49.7
 
 30
 Approx calories -3000 Protein- Rating:heavy (Heavy, Medium or Light) (tracking optional)
