@@ -84,7 +84,8 @@ WORK HARD FROM TOMORROW. Get 30-40+ per week in deep focus. ALWAYS.
 5
 Approx calories - Protein- Rating: (Heavy, Medium or Light) (tracking optional)
 
-CP/Math/Physics: Sessions-> Progress ->
+CP/Math/Physics: Sessions->1 Progress ->meh. tried but failing. will give contest 1 a week to get SOME wins and break tunnel vision. Also decided to go through editorials for problems in CF contests since
+I dont intend to upsolve the contest problems as usaco.guide and trianing are the main targets.
 Book: Sessions-> Progress -> (tracking optional)
 Guitar: Sessions-> Progress ->
 Exercise: Sessions-> Progress -> Gym:Y
