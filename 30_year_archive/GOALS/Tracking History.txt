@@ -1,6 +1,139 @@
 Put all past weekly tracking here to find trends
 
 
+30/11 - 6/12
+
+
+THEME: Keep perfecting monk mode. Do great work, USACO and guitar. No distractions.
+
+VERDICT: Learned a few things. Did great overall. Was overwhelmed but figured out some solutions
+Work-> Procrastination and not doing what you plan to causes stress and anxiety. Doing it immediately solves it immediately.
+Do it asap and do 40+ hrs offocused work per week without fail and you will do great. Did 30 hrs this week, but need to do 40+ from next
+usaco-> Figured out a small flaw. I am concentrating and definitely improving, but also I am developing tunnel vision. Thats a flaw that can be solved by always giving 1 virtual contest on sunday morning.
+Need to get SOME win. Also read editorials from contest since I don't intend to track my progress using those problems. Those problems are just throwaways. Learn, solve, move on. Don't give >4 hrs on a contest.
+2.5+1.5.
+Guitar-> Continue doing more. Do some in morning as well because this is the last missing piece.
+Exercise-> Solved a small issue. Need to try and go wednesday if possible. And also get perfect sleep during sleep days either in afternoon (if its at 5) or good sleep at morning by going to bed early the night before.
+If sleep fails exercise will suffer the most. Did cardio and sessions were reasonably intense. Increase weight from next week. Did a bit less but still decent because I did diet.
+Now from next week have less caloric deficit and more intense workouts.
+
+Also solved the overwhelm problem. I just need to be in flow and figure out whats causing the anxiety instead of assuming its from work pressure. Its never that. Its always solvable. For eg this week it was not being 
+able to figure out what to ask, and what to do. I solved it and it immediately solved a huge chunk of the anxiety.Just need to keep doing that.
+
+
+
+1. USACO 15+ hours. Aim for 3 sums. When stuck keep exploring possibilities. Have perfect focus.
+DONE. very good focus. zero sums but thats fine. Will give 1 contest from tomorrow, just to get a win. The contest will be just for fun, not accounted for in growth metrics. Just to develop confidence, flow state &
+get wins. Read editorials for problems you don't intend to try and go through ideas just for fun. Its a separate muscle instead of the slow growth. Like walking after gym.
+2. Give 1 CF virtual contest on sunday. Contests are just for fun to get a win. Read editorials for fun.
+3. Work 40+ hrs. Get into flow. Do from work pending and learn things even when not urgent
+4. Guitar 10+ hrs. Aim for 2-3 hrs a day. Do theory as well. Pick songs from classical guitar shed. Do atleast 1/2 session before 5 PM
+5. Do some sums from Sears & Zemansky physics. DONE
+6. Read book. Relax with Opera. DONE
+7. Gym 4 days a week. Do cardio everyday. Adhere to gym routine for the day. DECENT. Did 2 days intense, but bad. Need 4 days. Sleep got messed up for 1 day. Will just go wed to ensure I get 4 days
+from next week. Also increase confidence, and dont care for hairstyle. That was  abig reason for not going on sunday. BUT I need to just go, and have my hair ponytail and not care. Once i practice it will become
+effortless.
+8. Perfect routine. Relax on sunday(no need due to nightfall). Total 65 hrs a week. DONE
+9. Get weight <50 DONE
+
+
+
+Weight: 50.3 
+WEIGHT NOW: 49.7
+
+30
+Approx calories -3000 Protein- Rating:heavy (Heavy, Medium or Light) (tracking optional)
+
+CP/Math/Physics: Sessions->3 Progress ->idek how to proceed. stuck bad in this one.
+Book: Sessions-> Progress -> (tracking optional)
+Guitar: Sessions->10 mins Progress -> had to go to resturant. so unable to do. will reduce visit as well. ate a lot.
+Exercise: Sessions->0 Progress ->0 Gym:
+Work: Sessions->1/2 Progress ->just trainings completed.
+Sleep:good (Good/Decent/Bad) (tracking optional)
+
+
+
+1
+Approx calories - Protein- Rating: (Heavy, Medium or Light) (tracking optional)
+
+CP/Math/Physics: Sessions-> 1 Progress ->i think i understand now.just need to implement the lca idea properly. still stuck since its so hard to implement with many cases. sketch the possibilities.
+Book: Sessions-> Progress -> (tracking optional)
+Guitar: Sessions->1/2 Progress ->can do better. need 2 sessions
+Exercise: Sessions->1/2 Progress ->good. did cardio as well 15 mins Gym:Y 
+Work: Sessions->3 Progress ->
+Sleep:decent (Good/Decent/Bad) (tracking optional)
+
+
+2
+Approx calories - Protein- Rating: (Heavy, Medium or Light) (tracking optional)
+
+CP/Math/Physics: Sessions->1 Progress ->stuck. expected roadblock, most probably due to dp concepts. its fine. will keep in backburner, and keep doing as much as possible. And implement theory first.
+Book: Sessions-> Progress -> (tracking optional)
+Guitar: Sessions->1/2 Progress ->decent. did 2 sessions but shallow. will do more.
+Exercise: Sessions->0 Progress ->0 Gym:N 
+Work: Sessions-> 3 Progress ->lots of work.
+Sleep: good (Good/Decent/Bad) (tracking optional)
+
+
+3
+Approx calories - Protein- Rating: (Heavy, Medium or Light) (tracking optional)
+
+CP/Math/Physics: Sessions->0 Progress ->0. wow. wasnt able to do it first time in many days. got lots of work, will see what I can do. Need to understand Astellas asap. Will makeup tomorrow and weekend
+Book: Sessions->0 Progress -> (tracking optional)
+Guitar: Sessions->1 Progress ->good. need to keep this up
+Exercise: Sessions->1/2 Progress -> intense + cardio done Gym:Y
+Work: Sessions->4 Progress ->
+Sleep:decent (Good/Decent/Bad) (tracking optional)
+
+
+4
+Approx calories - Protein- Rating: (Heavy, Medium or Light) (tracking optional)
+
+CP/Math/Physics: Sessions->3 Progress ->always feeling close so keep getting stuck. I NEED TO HAVE A BREAKTHROUGH. I will just try 5 hours more. If I cannot then I will leave in backburner and try others. I WILL be able
+to do both of them later anyways. Not an issue.
+Book: Sessions-> Progress -> (tracking optional)
+Guitar: Sessions-> Progress ->
+Exercise: Sessions->0 Progress -> Gym: N WALK
+Work: Sessions->0 Progress ->0
+Sleep:good (Good/Decent/Bad) (tracking optional)
+
+basically did a sunday today. only did usaco and guitar. will just have to work on sunday. NO ALTERNATIVE. Need to work and be intense on sunday. Will relax today night.
+WORK HARD FROM TOMORROW. Get 30-40+ per week in deep focus. ALWAYS.
+
+5
+Approx calories - Protein- Rating: (Heavy, Medium or Light) (tracking optional)
+
+CP/Math/Physics: Sessions->1 Progress ->meh. tried but failing. will give contest 1 a week to get SOME wins and break tunnel vision. Also decided to go through editorials for problems in CF contests since
+I dont intend to upsolve the contest problems as usaco.guide and trianing are the main targets.
+Book: Sessions-> Progress -> (tracking optional)
+Guitar: Sessions->0 Progress ->messed up. got too delayed and now its 9:35 so will let go and do tomorrow. Just need to focus and do atleast SOME before 5.
+
+
+Exercise: Sessions-> Progress -> Gym: VERY tired today. Didn't get to sleep in afternoon. Need to ensure sleep is great in gym days. Will just do some exercise and have intense session tomorrow to compensate.
+Work: Sessions->1 Progress ->solved stress partly. need to do more to get good at it. Need to definitely work 40+ hrs from tomorrow and with full focus.
+Sleep:decent (Good/Decent/Bad) (tracking optional)
+
+6
+Approx calories - Protein- Rating: (Heavy, Medium or Light) (tracking optional)
+
+CP/Math/Physics: Sessions->1 Progress ->did 1 small contest. fine and decent performance. Will do more from next week.
+This is the way. I NEED to give contest to get atleast SOME wins, BUT I need to remember that its always the progress in usaco that determines my progress.
+Book: Sessions-> Progress -> (tracking optional)
+Guitar: Sessions-> Progress ->
+Exercise: Sessions->0 Progress ->0 Gym: bad but understandable. Need to develop confidence with different hairstyles, and just go without caring.
+Work: Sessions->1 Progress ->figured out some things. Need to go through again tomorrow and discuss with Glen.
+Sleep:good (Good/Decent/Bad) (tracking optional)
+
+
+
+
+
+
+
+
+
+
+
 23-29
 
 
