@@ -112,7 +112,8 @@ Sleep:decent (Good/Decent/Bad) (tracking optional)
 6
 Approx calories - Protein- Rating: (Heavy, Medium or Light) (tracking optional)
 
-CP/Math/Physics: Sessions-> Progress ->
+CP/Math/Physics: Sessions->1 Progress ->did 1 small contest. fine and decent performance. Will do more from next week.
+This is the way. I NEED to give contest to get atleast SOME wins, BUT I need to remember that its always the progress in usaco that determines my progress.
 Book: Sessions-> Progress -> (tracking optional)
 Guitar: Sessions-> Progress ->
 Exercise: Sessions-> Progress -> Gym:Y
