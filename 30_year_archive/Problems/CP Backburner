@@ -11,13 +11,14 @@ given in pdf usnig code and turn pseudocode into code first before attempting th
 
 The missing theory was backtracking. I didn't know I could backtrack instead of getting MLE. But still unable to solve it after this. Same issue due to multiple nodes having same distance but different from the "a" node
 
-https://usaco.org/index.php?page=viewproblem2&cpid=968
+https://usaco.org/index.php?page=viewproblem2&cpid=968 TRY after 31/12
 
 I think its similar to the floodfill issue I was facing. Something I can precompute. Its giving TLE if I do O(NxM) and giving MLE if I precompute everything in a matrix O(N^2). None are working.
 LCA needs to be calculated, but not sure how much I CAN precompute. Something weird is going on. I need to see the rpevious as well as this because at first glance they look similar issues of me facing TLE
 due to not being able to precompute properly. Some trick of precomputation or dp like pattern I am missing.
 
-https://usaco.org/index.php?page=viewproblem2&cpid=1110
+https://usaco.org/index.php?page=viewproblem2&cpid=1110 TRY after 31/12
+
 
 Just tired of flood fills. This wont be done before a week so letting go for now. Later once I shuffle some more topics will come again. Very last problem so not bad.
 
