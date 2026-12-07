@@ -25,8 +25,8 @@ CP/Math/Physics: Sessions->1.5 Progress ->started milk visits. stuck
 I need to avoid tunnel vision. When stuck just ensure you have correctly implemented what you thought. Then try very different ideas as well. Also follow your strategy and learnings section very well.
 Book: Sessions-> Progress -> (tracking optional)
 Guitar: Sessions-> Progress ->
-Exercise: Sessions-> Progress -> Gym:
-Work: Sessions->3 Progress ->
+Exercise: Sessions->0 Progress ->0 Gym:
+Work: Sessions->3 Progress ->discussion with glen & documentation
 Sleep: good (Good/Decent/Bad) (tracking optional)
 
 
