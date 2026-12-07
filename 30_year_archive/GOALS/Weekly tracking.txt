@@ -25,7 +25,7 @@ CP/Math/Physics: Sessions->1.5 Progress ->started milk visits. stuck
 Book: Sessions-> Progress -> (tracking optional)
 Guitar: Sessions-> Progress ->
 Exercise: Sessions-> Progress -> Gym:
-Work: Sessions-> Progress ->
+Work: Sessions->3 Progress ->
 Sleep: good (Good/Decent/Bad) (tracking optional)
 
 
