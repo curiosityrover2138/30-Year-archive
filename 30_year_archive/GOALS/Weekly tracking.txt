@@ -58,7 +58,7 @@ Book: Sessions-> Progress -> (tracking optional)
 Guitar: Sessions-> Progress ->
 Exercise: Sessions-> Progress -> Gym:Y
 Work: Sessions-> Progress ->
-Sleep: (Good/Decent/Bad) (tracking optional)
+Sleep:bad. mix of diet+cold+no gym. I am pathetic. Need to get my weekly goals and focus hard. (Good/Decent/Bad) (tracking optional)
 
 10
 Approx calories - Protein- Rating: (Heavy, Medium or Light) (tracking optional)
