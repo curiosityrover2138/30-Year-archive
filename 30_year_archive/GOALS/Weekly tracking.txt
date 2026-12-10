@@ -30,7 +30,7 @@ Approx calories - Protein- Rating: (Heavy, Medium or Light) (tracking optional)
 CP/Math/Physics: Sessions-> Progress ->
 Book: Sessions-> Progress -> (tracking optional)
 Guitar: Sessions-> Progress ->
-Exercise: Sessions-> Progress -> Gym:Y
+Exercise: Sessions-> Progress -> Gym:
 Work: Sessions-> Progress ->
 Sleep: (Good/Decent/Bad) (tracking optional)
 
@@ -64,3 +64,43 @@ Guitar: Sessions-> Progress ->
 Exercise: Sessions-> Progress -> Gym:Y
 Work: Sessions-> Progress ->
 Sleep: (Good/Decent/Bad) (tracking optional)
+
+
+
+
+14
+Approx calories - Protein- Rating: (Heavy, Medium or Light) (tracking optional)
+
+CP/Math/Physics: Sessions-> Progress ->
+Book: Sessions-> Progress -> (tracking optional)
+Guitar: Sessions-> Progress ->
+Exercise: Sessions-> Progress -> Gym:
+Work: Sessions-> Progress ->
+Sleep: (Good/Decent/Bad) (tracking optional)
+
+
+
+15
+Approx calories - Protein- Rating: (Heavy, Medium or Light) (tracking optional)
+
+CP/Math/Physics: Sessions-> Progress ->
+Book: Sessions-> Progress -> (tracking optional)
+Guitar: Sessions-> Progress ->
+Exercise: Sessions-> Progress -> Gym:Y
+Work: Sessions-> Progress ->
+Sleep: (Good/Decent/Bad) (tracking optional)
+
+
+
+16
+Approx calories - Protein- Rating: (Heavy, Medium or Light) (tracking optional)
+
+CP/Math/Physics: Sessions-> Progress ->
+Book: Sessions-> Progress -> (tracking optional)
+Guitar: Sessions-> Progress ->
+Exercise: Sessions-> Progress -> Gym:Y
+Work: Sessions-> Progress ->
+Sleep: (Good/Decent/Bad) (tracking optional)
+
+
+
