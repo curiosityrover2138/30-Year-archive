@@ -54,7 +54,7 @@ Sleep: (Good/Decent/Bad) (tracking optional)
 
 12
 Approx calories - Protein- Rating: (Heavy, Medium or Light) (tracking optional)
-
+SICK
 CP/Math/Physics: Sessions-> Progress ->
 Book: Sessions-> Progress -> (tracking optional)
 Guitar: Sessions-> Progress ->
