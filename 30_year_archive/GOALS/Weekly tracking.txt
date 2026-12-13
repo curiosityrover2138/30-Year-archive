@@ -27,11 +27,11 @@ Approx calories - Protein- Rating: (Heavy, Medium or Light) (tracking optional)
 HALF DAY. RECOVERING. 
 
 CP/Math/Physics: Sessions->1 Progress ->1 virtual contest.
-Book: Sessions-> Progress -> (tracking optional)
+Book: Sessions->0 Progress -> (tracking optional)
 Guitar: Sessions-> Progress ->
-Exercise: Sessions-> Progress -> Gym:
-Work: Sessions-> Progress ->
-Sleep: good (Good/Decent/Bad) (tracking optional)
+Exercise: Sessions->0 Progress -> Gym:
+Work: Sessions->0 Progress ->
+Sleep: very good (Good/Decent/Bad) (tracking optional)
 
 
 
