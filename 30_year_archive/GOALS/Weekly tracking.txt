@@ -44,7 +44,7 @@ CP/Math/Physics: Sessions->1/2 Progress -> bad, need more. its ok will focus on 
 Book: Sessions-> Progress -> (tracking optional)
 Guitar: Sessions-> Progress ->
 Exercise: Sessions-> Progress -> Gym:
-Work: Sessions-> Progress ->
+Work: Sessions->4 Progress ->messaging changes + loading kft
 Sleep: (Good/Decent/Bad) (tracking optional)
 
 
