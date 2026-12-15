@@ -5,7 +5,7 @@ Instead of redoing the walk from scratch for every node, cache all answers globa
 record every node you step on in a path
 Stop the while loop early when hitting any visited or solved node
 Batch-assign ans for the entire path right after the while loop
-Iterative implementation is easier to write and track
+Iterative implementation is easier to write and track. Will probably choose this for graph problems
 
 #include <iostream>
 #include <vector>
