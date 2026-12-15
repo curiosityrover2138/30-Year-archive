@@ -5,6 +5,71 @@ Instead of redoing the walk from scratch for every node, cache all answers globa
 record every node you step on in a path
 Stop the while loop early when hitting any visited or solved node
 Batch-assign ans for the entire path right after the while loop
+Iterative implementation is easier to write and track
+
+#include <iostream>
+#include <vector>
+
+using namespace std;
+
+int main() {
+    // Fast I/O for large constraints (N <= 2e5)
+    ios::sync_with_stdio(false);
+    cin.tie(nullptr);
+
+    int n;
+    if (!(cin >> n)) return 0;
+
+    vector<int> p(n);
+    for (int i = 0; i < n; i++) {
+        cin >> p[i];
+        p[i]--; // Convert to 0-indexed
+    }
+
+    // 0 = unvisited, 1 = currently in path, 2 = finished
+    vector<int> state(n, 0);
+    vector<int> ans(n);
+
+    for (int start = 0; start < n; start++) {
+        if (state[start] != 0) continue;
+
+        vector<int> path;
+        int curr = start;
+
+        // Walk forward until we hit any visited node
+        while (state[curr] == 0) {
+            state[curr] = 1;
+            path.push_back(curr);
+            curr = p[curr];
+        }
+
+        // Case 1: Hit a node from the current walk (new cycle found)
+        if (state[curr] == 1) {
+            bool in_cycle = false;
+            for (int node : path) {
+                if (node == curr) in_cycle = true;
+                ans[node] = in_cycle ? node : curr;
+                state[node] = 2;
+            }
+        } 
+        // Case 2: Merged into an already-solved path/cycle
+        else {
+            for (int node : path) {
+                ans[node] = ans[curr];
+                state[node] = 2;
+            }
+        }
+    }
+
+    for (int i = 0; i < n; i++) {
+        cout << ans[i] + 1 << (i == n - 1 ? "\n" : " ");
+    }
+
+    return 0;
+}
+
+
+Recursive implementation
 
 #include <iostream>
 #include <vector>
