@@ -83,9 +83,9 @@ Approx calories - Protein- Rating: (Heavy, Medium or Light) (tracking optional)
 CP/Math/Physics: Sessions-> Progress ->
 Book: Sessions-> Progress -> (tracking optional)
 Guitar: Sessions-> Progress ->
-Exercise: Sessions-> Progress -> Gym:Y
-Work: Sessions-> Progress ->
-Sleep: (Good/Decent/Bad) (tracking optional)
+Exercise: Sessions->1/2 Progress ->good intensity, did cardio as well Gym:Y
+Work: Sessions-> 5 Progress ->
+Sleep: very good (Good/Decent/Bad) (tracking optional)
 
 
 
