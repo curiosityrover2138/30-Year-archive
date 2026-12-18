@@ -7,12 +7,15 @@ Solve the motivation issue from previous weeks. Get high quality high volume wor
 
 VERDICT: I need to calm down. I am getting stressed by work for no reason. Don't let fake deadlines trigger you. Just focus on work, and workarounds. And keep discussing with relevant parties. 
 Its all iterative anyways. Just get a "first draft" by the fake deadline, and keep repeating for successive drafts
+still sick for half the week, had lots of work. Need to find a way to be better at work, merge it with guitar and usaco, and be EXTREMELY intense during the day. I am reaching around 70-80% but then burning out
+due to overwhelm, or wanting to sleep, or just cough and cold. Need to find a way so that I CAN do all things in the day, specially when work is 8-10 hrs. ALSO focus on thinking of USACO, or working on guitar
+when processes are running at work.
 
-1. USACO 15+ hours. Aim for 3 sums and LEARN. When stuck keep exploring possibilities. Have perfect focus.
+1. USACO 15+ hours. Aim for 3 sums and LEARN. When stuck keep exploring possibilities. Have perfect focus. NOT DONE
 2. Give 1 CF virtual contest on sundays. Contests are just for fun to get a win. Read editorials for fun.
-3. Work 40+ hrs. Get into flow. Do from work pending and learn things even when not urgent. Do most of Izervay work and discuss with Glen.
-4. Guitar 10+ hrs. Aim for 2-3 hrs a day. Do theory as well. Do atleast 1/2 session before 5 PM
-5. Do some sums from Sears & Zemansky physics.
+3. Work 40+ hrs. Get into flow. Do from work pending and learn things even when not urgent. Do most of Izervay work and discuss with Glen. DONE
+4. Guitar 10+ hrs. Aim for 2-3 hrs a day. Do theory as well. Do atleast 1/2 session before 5 PM NOT DONE FAILED
+5. Do some sums from Sears & Zemansky physics. NOT DONE
 6. Gym 4 days a week. INTENSE. Do cardio as well. Walk/Cardio 3 days a week. Adhere to gym routine for the day. Be intense. If possible go on wednesday as well to get 4 days before sunday.
 7. Relax on saturday night. Watch 1 opera saturday morning. Read some books and manga. 
 8. Get weight 48.7. Have perfect diet and good protein. Dont eat heavy ever and drink lots of water.
@@ -93,9 +96,9 @@ Sleep: very good (Good/Decent/Bad) (tracking optional)
 18
 Approx calories - Protein- Rating: (Heavy, Medium or Light) (tracking optional)
 
-CP/Math/Physics: Sessions-> Progress ->
+CP/Math/Physics: Sessions->0 Progress ->0
 Book: Sessions-> Progress -> (tracking optional)
-Guitar: Sessions-> Progress ->
+Guitar: Sessions->0 Progress ->0 bad. lots of work, sleep and feeling tired after work is causing issues
 Exercise: Sessions-> Progress -> Gym:Y probably wont be able to due to work, but will try. NAH won't make it, will go tomorrow
 Work: Sessions->5 Progress ->lots of work
 Sleep: decent, need to stop drinking coffee in evening (Good/Decent/Bad) (tracking optional)
