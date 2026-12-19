@@ -1,4 +1,79 @@
 
+Bovine shuffle
+
+Store states instead of having 1 state for visited
+
+
+#define ll  long long
+
+vector<int> relationships(1e6,-1);
+vector<int> ans(1e6,1);
+
+vector<int> visited(1e6,0);
+int ans2 = 0;
+
+void dfs(int curr){
+    if (visited[curr] == 1) {
+        int temp = curr;
+        do {
+            ans2++;
+            temp = relationships[temp];
+        } while (temp != curr);
+        return;
+    }
+    if (visited[curr] == 2) {
+        return;
+    }
+
+    visited[curr] = 1;
+    dfs(relationships[curr]);
+    visited[curr] = 2;
+}
+
+
+int main() {
+    ios::sync_with_stdio(false);
+    cin.tie(nullptr);
+
+    FILE* fin = fopen(TASK ".in", "r");
+    if (fin) {
+        freopen(TASK ".in", "r", stdin);
+        freopen(TASK ".out", "w", stdout);
+    }
+
+    int n;
+    cin>>n;
+
+    
+
+    for(int i=0;i<n;i++){
+        cin>>relationships[i];
+        relationships[i]--;
+    }
+    for(int i=0;i<n;i++){
+        if(!visited[i]){
+            dfs(i);
+        }
+
+       
+        
+    }
+    
+
+    
+    cout<<ans2<<endl;
+
+
+
+
+
+
+    return 0;
+}
+
+
+
+
 https://codeforces.com/contest/1020/problem/B
 
 Instead of redoing the walk from scratch for every node, cache all answers globally and batch-solve every node visited along a single walk so each node is processed at most once.
