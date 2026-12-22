@@ -1,4 +1,110 @@
 
+Planet cycles
+
+Had the idea correct, just used AI to implement, discipline issue, will keep improving. Just get so frustrated and get rattled by stress in other areas. Need to stop doing this and follow my strategy and learnings
+to the t
+
+/*
+ID: hvt19982
+LANG: C++
+TASK: shuffle
+*/
+
+#define TASK "shuffle"
+
+
+#include <bits/stdc++.h>
+
+using namespace std;
+
+#define ll  long long
+
+// Something to do with cycles, and a node either being part of cycle or NOT part of cycle
+// Need to think more. I have the theory, need to sketch out scenarios and think
+
+// Either it will be a cycle or it will be connected to a cycle
+
+
+const int MAXN = 200005; 
+vector<int> vec(MAXN);
+vector<int> state(MAXN, 0); // 0 = unvisited, 1 = visiting (in current path), 2 = done
+vector<int> ans(MAXN, 0);
+
+void dfs(int curr) {
+    state[curr] = 1; // Mark as currently in the recursion stack
+    int nxt = vec[curr];
+
+    if (state[nxt] == 0) {
+        dfs(nxt);
+    } else if (state[nxt] == 1) {
+        // Found a new cycle starting at nxt
+        int tmp = nxt;
+        int cycle_length = 0;
+        vector<int> cycle_nodes;
+        do {
+            cycle_nodes.push_back(tmp);
+            tmp = vec[tmp];
+            cycle_length++;
+        } while (tmp != nxt);
+
+        for (int node : cycle_nodes) {
+            ans[node] = cycle_length;
+            state[node] = 2; // Mark all cycle nodes as completely done
+        }
+    }
+
+    // If curr wasn't part of the cycle just found, it leads into nxt
+    if (state[curr] != 2) {
+        ans[curr] = ans[nxt] + 1;
+        state[curr] = 2;
+    }
+}
+    
+    
+    
+    
+
+
+int main() {
+    ios::sync_with_stdio(false);
+    cin.tie(nullptr);
+
+    FILE* fin = fopen(TASK ".in", "r");
+    if (fin) {
+        freopen(TASK ".in", "r", stdin);
+        freopen(TASK ".out", "w", stdout);
+    }
+
+    
+    
+    int n;
+    if (!(cin >> n)) return 0;
+
+    for (int i = 0; i < n; i++) {
+        cin >> vec[i];
+        vec[i]--; // Convert 1-based planet input to 0-based index
+    }
+
+    for (int i = 0; i < n; i++) {
+        if (state[i] == 0) {
+            dfs(i);
+        }
+    }
+
+    for (int i = 0; i < n; i++) {
+        cout << ans[i] << " ";
+    }
+    cout << "\n";
+    
+    
+
+
+
+
+
+    return 0;
+}
+
 Bovine shuffle
 
 Store states instead of having 1 state for visited
