@@ -32,7 +32,8 @@ had to do some housework
 22
 Approx calories - Protein- Rating: (Heavy, Medium or Light) (tracking optional)
 
-CP/Math/Physics: Sessions-> Progress ->
+CP/Math/Physics: Sessions-> 1 Progress ->1 done. took SOME help in implementation. Not ideal. Need to have ideal flow and follow strategy and learnings perfectly. Keep revising things in the learnings section otherwise.
+Its fine for now though. I will improve as I keep doing more problems totally myself. Need to try as if I am giving interview and not use anything except editor.
 Book: Sessions-> Progress -> (tracking optional)
 Guitar: Sessions-> Progress ->
 Exercise: Sessions-> Progress -> Gym:Y go in evening since its so cold
