@@ -36,7 +36,7 @@ CP/Math/Physics: Sessions-> 1 Progress ->1 done. took SOME help in implementatio
 Its fine for now though. I will improve as I keep doing more problems totally myself. Need to try as if I am giving interview and not use anything except editor.
 Book: Sessions-> Progress -> (tracking optional)
 Guitar: Sessions-> Progress ->
-Exercise: Sessions->0 lots of work, wont be able to go Progress -> Gym:Y go in evening since its so cold
+Exercise: Sessions->0 lots of work, wont be able to go Progress -> Gym:Y
 Work: Sessions->4 Progress ->genentech
 Sleep:good (Good/Decent/Bad) (tracking optional)
 
