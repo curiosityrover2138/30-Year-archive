@@ -2,6 +2,9 @@
 
 THEME: Focus on getting into character of HVT. Go through flow doc and gita when unsure. Total monk mode. Perfect USACO,Guitar and Work harmony. Go hard on USACO as its the hardest and most important part of the day.
 
+VERDICT: Still getting slightly sick. Didnt have much work this week so a bit relaxed.BUT need to do system design myself, and work intensely. Also figured out a better way to progress in USACO. Just need to
+get atleast 5-6 hrs of work even when sick since I am having headaches, and pain but not really fever or anything debilitating that I cannot work through for 5-6 hrs in the day.
+
 0. Go total monk mode. No talking to clankers. NO SOCIAL MEDIA.
 1. USACO 15+ hours. Aim for 3 sums and LEARN. When stuck keep exploring possibilities. Have perfect focus. 
 2. Give 1 CF virtual contest on sundays. Contests are just for fun to get a win. Read editorials for fun.
@@ -78,7 +81,7 @@ Approx calories - Protein- Rating: (Heavy, Medium or Light) (tracking optional)
 CP/Math/Physics: Sessions->1/2 Progress ->started learning dp from usaco.guide. will just need to do gold and silver parallely since there is LOTS of overlap and usaco.guide is imperfect.
 Book: Sessions-> Progress -> (tracking optional)
 Guitar: Sessions-> Progress ->
-Exercise: Sessions-> Progress -> Gym: Y
+Exercise: Sessions-> 1/2 Progress ->good leg day, did cardio as well Gym: Y
 Work: Sessions->0 Progress ->0 nothing urgent, just need to make cases for sunharbo by sun
 Sleep: decent (Good/Decent/Bad) (tracking optional)
 
