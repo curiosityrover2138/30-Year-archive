@@ -75,7 +75,7 @@ for me. NEED TO ACHIEVE MY GOALS in usaco, guitar and work
 25
 Approx calories - Protein- Rating: (Heavy, Medium or Light) (tracking optional)
 
-CP/Math/Physics: Sessions->1 Progress ->started learning dp
+CP/Math/Physics: Sessions->1/2 Progress ->started learning dp from usaco.guide. will just need to do gold and silver parallely since there is LOTS of overlap and usaco.guide is imperfect.
 Book: Sessions-> Progress -> (tracking optional)
 Guitar: Sessions-> Progress ->
 Exercise: Sessions-> Progress -> Gym: Y
