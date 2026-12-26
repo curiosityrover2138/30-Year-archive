@@ -101,7 +101,7 @@ Approx calories - Protein- Rating: (Heavy, Medium or Light) (tracking optional)
 
 CP/Math/Physics: Sessions->1/2 Progress ->started learning dp from usaco.guide. will just need to do gold and silver parallely since there is LOTS of overlap and usaco.guide is imperfect.
 Book: Sessions-> Progress -> (tracking optional)
-Guitar: Sessions-> Progress ->
+Guitar: Sessions-> 1 hr Progress ->
 Exercise: Sessions-> 1/2 Progress ->good leg day, did cardio as well Gym: Y
 Work: Sessions->0 Progress ->0 nothing urgent, just need to make cases for sunharbo by sun
 Sleep: decent (Good/Decent/Bad) (tracking optional)
@@ -112,7 +112,9 @@ Approx calories - Protein- Rating: (Heavy, Medium or Light) (tracking optional)
 
 CP/Math/Physics: Sessions->1 Progress ->doing dp. 
 Book: Sessions-> Progress -> (tracking optional)
-Guitar: Sessions-> Progress ->
+Guitar: Sessions-> 0 Progress ->guests came into house. uninvited bs. It will reduce as I move to new home. But anyways its 
+very hard almost impossible to have that discipline. Its fine, I will cultivate it. But most importantly its also on me.
+I need to grab any moment I can, when I can. I didnt do it so far. So I am not in a position to complain.
 Exercise: Sessions-> Progress -> Gym:tired and slightly sick. wont be able to go
 Work: Sessions->0 Progress ->0 stalled because got monday leave as well. Will have to finish test cases by tomorrow
 Sleep: good (Good/Decent/Bad) (tracking optional)
