@@ -124,10 +124,10 @@ Sleep: good (Good/Decent/Bad) (tracking optional)
 
 Approx calories - Protein- Rating: (Heavy, Medium or Light) (tracking optional)
 
-CP/Math/Physics: Sessions-> Progress ->
+CP/Math/Physics: Sessions->3 Progress ->stuck in 1 dp prob. doing contest
 Book: Sessions-> Progress -> (tracking optional)
 Guitar: Sessions-> Progress ->
-Exercise: Sessions-> Progress -> Gym:Y
+Exercise: Sessions->1/4 Progress -> didnt go to gym just did some weights at home Gym:Y
 Work: Sessions->0 Progress ->
 Sleep:good (Good/Decent/Bad) (tracking optional)
 
