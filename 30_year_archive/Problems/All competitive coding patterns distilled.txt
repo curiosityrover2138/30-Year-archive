@@ -6137,6 +6137,8 @@ public:
 
 128. Coin combinations II-> reverse the loop order from coin combinations 1 and sort the array. The idea is that we need to not repeat the last coin chosen.
 
+think of it like this How many ways can I make sum j using only the coins I've unlocked so far?
+
 129. Coin combinations 1-> Basically just initialize dp[0] as 1 (doesn't mean anything, just for a 0 sum, there is only 1 way with 0). Then for each number add the previous number dp[i-nums[j]]
 
 130. Minimizing coins-> Similar to combination, just need to calculate the minimum value of coins, so add one and take the minimum of curr and value after adding one to the previous. All values in dp should be INT_MAX
