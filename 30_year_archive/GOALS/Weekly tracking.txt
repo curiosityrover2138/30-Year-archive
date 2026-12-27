@@ -128,5 +128,8 @@ CP/Math/Physics: Sessions-> Progress ->
 Book: Sessions-> Progress -> (tracking optional)
 Guitar: Sessions-> Progress ->
 Exercise: Sessions-> Progress -> Gym:Y
-Work: Sessions-> Progress ->
-Sleep: (Good/Decent/Bad) (tracking optional)
+Work: Sessions->0 Progress ->
+Sleep:good (Good/Decent/Bad) (tracking optional)
+
+Still wasting some time. I dont know whats wrong with me. Time is money. Need to leave this time wasting shit, and
+always catch myself when I waste time.
