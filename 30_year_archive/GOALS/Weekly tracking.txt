@@ -21,7 +21,7 @@ do. Do 10+ hrs of guitar and do lots of work. Make test cases and do system desi
 28
 Approx calories - Protein- Rating: (Heavy, Medium or Light) (tracking optional)
 
-CP/Math/Physics: Sessions->1 Progress ->studied dp. very hard to grasp it totally. I understand the basics but feel like NOT QUITE
+CP/Math/Physics: Sessions->1 Progress ->studied dp. very hard to grasp it totally. I understand the basics but feel like NOT QUITE. Do top down first. For ANY problem do ALL things, top down, bottom up and memoization.
 Book: Sessions-> Progress -> (tracking optional)
 Guitar: Sessions-> Progress ->
 Exercise: Sessions-> Progress -> Gym:Y
