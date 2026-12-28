@@ -27,7 +27,7 @@ my eyes closed. Go slow, dont worry, understand every little thing. Never mark a
 Book: Sessions-> Progress -> (tracking optional)
 Guitar: Sessions-> Progress ->
 Exercise: Sessions-> Progress -> Gym:won't be able to go today
-Work: Sessions-> Progress ->
+Work: Sessions->0 Progress ->0. got delayed. Need to complete the sunharbo test cases tomorrow, no other choice.
 Sleep: good (Good/Decent/Bad) (tracking optional)
 
 
