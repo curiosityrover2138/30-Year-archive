@@ -2,6 +2,29 @@
 Distill all patterns that you can encounter in competitive programming and make a list of problems and techniques having that pattern. Should ideally contain no more than 500 problems when I am a GM. Maximum 1000 problems. Simplify when needed. Gradatim Ferociter.
 https://codeforces.com/profile/Qingyu 5 years is the best time to get to LGM. Aim for this.
 
+Question: You are given N≤20
+ numbers, each up to 109
+. Is there a subset with sum equal to given goal S
+?
+for(int mask = 0; mask < (1 << n); mask++) {
+	long long sum_of_this_subset = 0;
+	for(int i = 0; i < n; i++) {
+		if(mask & (1 << i)) {
+			sum_of_this_subset += a[i];
+		}
+	}
+	if(sum_of_this_subset == S) {
+		puts("YES");
+		return 0;
+	}
+}
+puts("NO");
+
+The idea is lets say if an array is of size N, then we choose some combination from 0 -2^N which means we choose some and not choose others from the powerset.
+For that combination of lets say 100101010 something like this, we iterate again from 0-N in the inner loop. If mask & 1<<i ==1 which means that is "ON" and we choose it. If that combo gives us the sum equal to S
+then an answer is valid, and we break
+
+
 
 Pattern for finding subtrees:
 
