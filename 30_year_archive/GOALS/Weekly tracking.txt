@@ -27,7 +27,7 @@ my eyes closed. Go slow, dont worry, understand every little thing. Never mark a
 Book: Sessions-> Progress -> (tracking optional)
 Guitar: Sessions-> 0Progress ->had to go on birthday outing. other people always ruin plans and targets. need to makeup somehow in this week. guitar is a big priority
 Exercise: Sessions-> Progress -> Gym:won't be able to go today
-Work: Sessions->0 Progress ->0. got delayed. Need to complete the sunharbo test cases tomorrow, no other choice.
+Work: Sessions->1 Progress ->did some. need to work more. got delayed. Need to complete the sunharbo test cases tomorrow, no other choice.
 Sleep: good (Good/Decent/Bad) (tracking optional)
 
 
